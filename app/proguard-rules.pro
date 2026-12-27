@@ -1,0 +1,16 @@
+# Klick ProGuard / R8 rules
+-keepattributes *Annotation*,Signature,InnerClasses,EnclosingMethod
+-keep class app.klick.data.local.** { *; }
+-keep class app.klick.crypto.** { *; }
+-keep class app.klick.bluetooth.** { *; }
+-keep class app.klick.p2p.** { *; }
+-keep class app.klick.audio.** { *; }
+-keep class app.klick.service.** { *; }
+-keep class computer.iroh.** { *; }
+-keep class com.sun.jna.** { *; }
+-keepclassmembers class * extends com.sun.jna.** { public *; }
+-keep class net.zetetic.database.** { *; }
+-keep class io.github.jaredmdobson.concentus.** { *; }
+-dontwarn com.google.errorprone.annotations.**
+-dontwarn javax.annotation.**
+-dontwarn java.awt.**

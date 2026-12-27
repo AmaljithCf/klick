@@ -1,0 +1,42 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Balanced outer radio-wave arcs inside the 66dp adaptive safe zone -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M63.1,25.9 A29.5,29.5 0,0 1,82.1 44.9"
+        android:strokeColor="#C9F36B"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.6" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M44.9,82.1 A29.5,29.5 0,0 1,25.9 63.1"
+        android:strokeColor="#C9F36B"
+        android:strokeAlpha="0.55"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.6" />
+
+    <!-- Tactile PTT button dial -->
+    <path
+        android:fillColor="#192620"
+        android:pathData="M54,31a23,23 0,1 1,0 46a23,23 0,1 1,0 -46z"
+        android:strokeColor="#C9F36B"
+        android:strokeWidth="4.0" />
+
+    <!-- Klick geometric K: Lime pulse stem + crisp Cream chevron arms -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M44.5,41.5 L44.5,66.5"
+        android:strokeColor="#C9F36B"
+        android:strokeLineCap="round"
+        android:strokeWidth="5.4" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M63.5,42 L50.5,54 L63.5,66"
+        android:strokeColor="#F1F0E6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="5.2" />
+</vector>
